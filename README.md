@@ -6,10 +6,15 @@ I build machine learning projects in Python. I focus on how models behave on new
 
 | Project | Engineering question | Evidence |
 |---|---|---|
-| [Sentinel-2 land cover](https://github.com/FahadZalsabhan/sentinel-land-cover) | Can the model classify unseen geographic blocks? | PyTorch, Optuna and two regional model cards |
+| [Al-Qassim land cover](https://github.com/FahadZalsabhan/sentinel-land-cover) | Can the model classify unseen geographic blocks? | PyTorch, 35 held-out blocks and class-level error analysis |
 | [Escalation audit](https://github.com/FahadZalsabhan/escalation-audit) | Why did a classifier score 0.986 AUC before deployment? | Leakage checks, time folds and a simulated callback policy |
 | [LipCommand](https://github.com/FahadZalsabhan/lipcommand) | Can a webcam recognize a personal set of silent commands? | Team project with MediaPipe, FastAPI and generated test clips |
 | [Saudi car prices](https://github.com/FahadZalsabhan/saudi-car-price-predictor) | How can a browser and API share one prediction service? | Scikit-learn pipelines, Gradio and FastAPI |
+
+## Experiments using the land-cover pipeline
+
+- [Po Valley model selection](https://github.com/FahadZalsabhan/po-valley-tuning) compares 20 Optuna trials and tests the selected model on unseen spatial blocks.
+- [Optimizer comparison](https://github.com/FahadZalsabhan/neural-network-optimizers) holds the architecture fixed to study learning rates, training curves and variability across seeds.
 
 ## More projects
 
