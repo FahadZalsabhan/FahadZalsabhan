@@ -1,4 +1,4 @@
-# Fahad Zalsabhan
+# Fahad
 
 I build machine learning projects in Python. I focus on how models behave on new data and how people use their predictions.
 
